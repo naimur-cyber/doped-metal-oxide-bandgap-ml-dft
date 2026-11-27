@@ -1,0 +1,111 @@
+{
+ "shares": {
+  "grouped": {
+   "Host / crystal phase": {
+    "abs": 0.209094880986244,
+    "share": 38.31357882094028
+   },
+   "Synthesis route and temperature": {
+    "abs": 0.1113500264389881,
+    "share": 20.403263793744532
+   },
+   "Dopant intrinsic": {
+    "abs": 0.06932852947130522,
+    "share": 12.703439060344486
+   },
+   "Dopant\u2013host mismatch": {
+    "abs": 0.06348643564622905,
+    "share": 11.632960810515357
+   },
+   "Dopant concentration": {
+    "abs": 0.0619322875227196,
+    "share": 11.348185897095009
+   },
+   "Microstructure / phase purity": {
+    "abs": 0.030553989004679268,
+    "share": 5.59857161736033
+   }
+  },
+  "random": {
+   "Host / crystal phase": {
+    "abs": 0.20646479744202967,
+    "share": 39.666386499647565
+   },
+   "Synthesis route and temperature": {
+    "abs": 0.12157868526635837,
+    "share": 23.357914664597697
+   },
+   "Dopant intrinsic": {
+    "abs": 0.06356049375388699,
+    "share": 12.211355846548187
+   },
+   "Dopant\u2013host mismatch": {
+    "abs": 0.04365967236507096,
+    "share": 8.387974414704473
+   },
+   "Dopant concentration": {
+    "abs": 0.05582973966591659,
+    "share": 10.72610953150378
+   },
+   "Microstructure / phase purity": {
+    "abs": 0.029409777187997792,
+    "share": 5.650259042998291
+   }
+  }
+ },
+ "counts": {
+  "Dopant intrinsic": 13,
+  "Host / crystal phase": 10,
+  "Synthesis route and temperature": 8,
+  "Dopant concentration": 7,
+  "Dopant\u2013host mismatch": 5,
+  "Microstructure / phase purity": 2
+ },
+ "groups": {
+  "Undoped_Eg_lit": "Host / crystal phase",
+  "Host_O_per_fu": "Host / crystal phase",
+  "OHE_Synth_Spray-Pyrolysis": "Synthesis route and temperature",
+  "OHE_Synth_Co-Precipitation": "Synthesis route and temperature",
+  "Synthesis_Temp(C)": "Synthesis route and temperature",
+  "Dopant_electronegativity": "Dopant intrinsic",
+  "Ionic_radius_mismatch_rel": "Dopant\u2013host mismatch",
+  "OHE_Synth_Hydrothermal": "Synthesis route and temperature",
+  "Dopant_ionization_energy_eV": "Dopant intrinsic",
+  "FE_Conc_x_EN": "Dopant concentration",
+  "EN_difference": "Dopant\u2013host mismatch",
+  "FE_Size_x_Conc": "Dopant concentration",
+  "Dopant_d_electrons": "Dopant intrinsic",
+  "OHE_Synth_Physical-Deposition": "Synthesis route and temperature",
+  "Ionic_Potential_Diff": "Dopant\u2013host mismatch",
+  "Dopant_atomic_number": "Dopant intrinsic",
+  "Dopant_group": "Dopant intrinsic",
+  "FE_Conc_x_IonMismatch": "Dopant concentration",
+  "Crystallite_Size_nm": "Microstructure / phase purity",
+  "Log_Conc": "Dopant concentration",
+  "Conc_1": "Dopant concentration",
+  "Conc_squared": "Dopant concentration",
+  "Host_electron_affinity_eV": "Host / crystal phase",
+  "Host_eff_mass_e": "Host / crystal phase",
+  "Dopant_ionic_radius_pm": "Dopant intrinsic",
+  "Dopant_period": "Dopant intrinsic",
+  "Dopant_common_ox_state": "Dopant intrinsic",
+  "Dopant_is_transition_metal": "Dopant intrinsic",
+  "Dopant_is_rare_earth": "Dopant intrinsic",
+  "Dopant_atomic_radius_pm": "Dopant intrinsic",
+  "Ox_state_diff": "Dopant\u2013host mismatch",
+  "Ionic_Potential_Dopant": "Dopant intrinsic",
+  "Ionic_Potential_Host": "Host / crystal phase",
+  "FE_Conc_x_OxDiff": "Dopant concentration",
+  "FE_IonicPotential_Ratio": "Dopant\u2013host mismatch",
+  "Has_d_electrons": "Dopant intrinsic",
+  "OHE_Synth_Sol-Gel": "Synthesis route and temperature",
+  "OHE_Synth_Combustion": "Synthesis route and temperature",
+  "OHE_Synth_Green-Synthesis": "Synthesis route and temperature",
+  "OHE_Phase_Anatase": "Host / crystal phase",
+  "OHE_Phase_Rutile": "Host / crystal phase",
+  "OHE_Phase_Wurtzite": "Host / crystal phase",
+  "OHE_Phase_Cubic": "Host / crystal phase",
+  "OHE_Phase_Hexagonal": "Host / crystal phase",
+  "Mixed_Phase": "Microstructure / phase purity"
+ }
+}

@@ -1,0 +1,7 @@
+system,description,n_Sn,n_Co,n_O,QE_version,E_PBE_Ry,E_PBEU_Ry,total_moment_PBE_muB,total_moment_PBEU_muB,pressure_PBE_kbar
+pristine,SnO2 2x2x2 supercell,16,0,32,7.5,-8407.31253671,,0.00,,-7.0
+Co_Sn,Co on Sn site (lowest state; PBE+U moment constrained to 1.0 muB),15,1,32,7.4.1,-8248.27208139,-8248.12089017,1.00,1.00,-36.4
+Co_Sn_highspin,Co on Sn site (unconstrained PBE+U solution from a high-moment start),15,1,32,7.4.1,,-8248.05905631,,5.12,
+Co_Sn+V_O,Co on Sn site with a nearest-neighbour O vacancy,15,1,31,7.5 (PBE); 7.4.1 (PBE+U),-8206.56461626,-8206.46315375,3.17,3.44,-7.1
+Co_i,Co in the channel interstitial site,16,1,32,7.4.1,-8690.32217148,-8690.24276241,2.31,2.21,49.9
+V_O,neutral O vacancy in pristine SnO2,16,0,31,7.4.1,-8365.50830995,,0.00,,5.1

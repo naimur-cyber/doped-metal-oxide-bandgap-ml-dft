@@ -1,0 +1,115 @@
+{
+ "rows_weighted": {
+  "rows": 400,
+  "papers": 120,
+  "var_lit": 0.22320713109375007,
+  "offset_share": 0.7085929769301117,
+  "response_share": 0.41323343007916413,
+  "two_cov_share": -0.12182640700927594,
+  "variance_removed": 0.5867665699208359,
+  "variance_removed_ci95": [
+   0.39849523105061535,
+   0.7282480540226591
+  ]
+ },
+ "paper_weighted": {
+  "rows": 400,
+  "papers": 120,
+  "var_lit": 0.21844303844859186,
+  "offset_share": 0.7562977912838358,
+  "response_share": 0.4010231008106179,
+  "two_cov_share": -0.15732089209445385,
+  "variance_removed": 0.598976899189382
+ },
+ "without_paper_601": {
+  "rows": 396,
+  "papers": 119,
+  "var_lit": 0.2011867788682278,
+  "offset_share": 0.7308468054771784,
+  "response_share": 0.45234979198749187,
+  "two_cov_share": -0.18319659746467037,
+  "variance_removed": 0.5476502080125081
+ },
+ "without_paper_511": {
+  "rows": 397,
+  "papers": 119,
+  "var_lit": 0.22442072182426132,
+  "offset_share": 0.7007100904324777,
+  "response_share": 0.40629733244545196,
+  "two_cov_share": -0.10700742287792932,
+  "variance_removed": 0.593702667554548
+ },
+ "without_both": {
+  "rows": 393,
+  "papers": 118,
+  "var_lit": 0.20221829591645146,
+  "offset_share": 0.7217003633079386,
+  "response_share": 0.44485778973636547,
+  "two_cov_share": -0.16655815304430432,
+  "variance_removed": 0.5551422102636345
+ },
+ "random_80_20_paper_overlap": {
+  "mean": 0.9717822580645161,
+  "p2.5": 0.9193548387096774,
+  "p97.5": 1.0,
+  "splits": 2000
+ },
+ "without_mixed_phase_rows": {
+  "rows": 376,
+  "papers": 111,
+  "var_lit": 0.2259927923763581,
+  "offset_share": 0.7341008318724338,
+  "response_share": 0.3998696793864841,
+  "two_cov_share": -0.13397051125891787,
+  "variance_removed": 0.6001303206135159,
+  "variance_removed_ci95": [
+   0.40293834461517186,
+   0.7388029059437562
+  ]
+ },
+ "matched_route_phase_temperature": {
+  "rows": 382,
+  "papers": 114,
+  "var_lit": 0.22455931036018756,
+  "offset_share": 0.7091959699122028,
+  "response_share": 0.42606885120406063,
+  "two_cov_share": -0.1352648211162633,
+  "variance_removed": 0.5739311487959393,
+  "variance_removed_ci95": [
+   0.3857589032676686,
+   0.7351684240358629
+  ]
+ },
+ "mixed_phase_flag": {
+  "rows": 42,
+  "papers": 16,
+  "doped_rows": 41
+ },
+ "sno2_co_spread": {
+  "all_three": {
+   "papers": [
+    601,
+    602,
+    606
+   ],
+   "sd_literature": 1.0205953237276832,
+   "sd_own": 0.3138706976046263
+  },
+  "without_602": {
+   "papers": [
+    601,
+    606
+   ],
+   "sd_literature": 0.9569511772057943,
+   "sd_own": 0.3064129385141706
+  },
+  "without_601": {
+   "papers": [
+    602,
+    606
+   ],
+   "sd_literature": 0.4572623851673008,
+   "sd_own": 0.12492219800962336
+  }
+ }
+}
