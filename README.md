@@ -2,7 +2,7 @@
 
 Code, data and derived results for
 
-> **Reference and laboratory baselines dominate reported band-gap changes in doped metal oxides: a paper-grouped analysis of 622 measurements and a first-principles case study of Co in SnO₂**
+> **Disentangling Paper Baselines from Dopant Effects in Metal-Oxide Band Gaps: A Machine-Learning Audit and Co:SnO₂ DFT Case Study**
 
 Running one command regenerates every number, table input and figure of the paper from the dataset and the DFT total energies.
 
@@ -17,7 +17,8 @@ python run_all.py            # about 35–40 min on one CPU core
 doped-metal-oxide-bandgap-ml-dft/
 ├── run_all.py                     single entry point (runs the seven steps below, in order)
 ├── requirements.txt               tested package versions
-├── LICENSE                        MIT
+├── LICENSE                         MIT
+├── Supplementary_Information.pdf                         
 ├── data/
 │   ├── Doped_Metal_Oxide_Bandgap_Dataset.xlsx   the dataset (sheets described below)
 │   ├── feature_list.json          the 45 model features, in the order used by the scripts
