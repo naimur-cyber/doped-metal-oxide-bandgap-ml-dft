@@ -14,7 +14,7 @@ python run_all.py            # about 35–40 min on one CPU core
 ## Layout
 
 ```
-Reproducibility_Package/
+doped-metal-oxide-bandgap-ml-dft/
 ├── run_all.py                     single entry point (runs the seven steps below, in order)
 ├── requirements.txt               tested package versions
 ├── LICENSE                        MIT
